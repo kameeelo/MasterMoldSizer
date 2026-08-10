@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+
+id = "moldsizer"
+version = "0.8.1"
+name = "MasterMoldSizer"
+tagline = "Prepare precise 3D master models for mold making"
+maintainer = "Kamran Lolo"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Import mesh files and export final STL files"
+clipboard = "Copy diagnostic logs for support"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+  "*.pyc",
+]
